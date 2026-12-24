@@ -14,7 +14,7 @@ I use GitHub to keep implementation work reviewable: small commits, clear pull r
 ## GitHub activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rizwanch786&show_icons=true&include_all_commits=true&theme=default" alt="GitHub stats showing commits, pull requests, issues, and stars" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rizwanch786&theme=github_dark" alt="GitHub stats showing commits, pull requests, issues, and stars" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rizwanch786&layout=compact&hide_border=true" alt="Most used languages on GitHub" />
 </p>
 

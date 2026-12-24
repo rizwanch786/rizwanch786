@@ -1,242 +1,78 @@
-# <div align="center">👋 Hi, I'm Muhammad Rizwan!</div>
+# Muhammad Rizwan
 
-<div align="center">
-  <img src="https://media.giphy.com/media/hVh9kYorSATXYcmcww/giphy.gif" width="100" alt="wave animation" style="margin: 20px 0;"/>
+**Odoo Techno-Functional Consultant**  
+Implementation, custom development, and integrations for accounting, inventory, POS, HRMS, and manufacturing.
 
-  **Cheif Technology Officer | Odoo Developer Lead | Python Enthusiast**
-  
-  <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=500&color=000086&center=true&vCenter=true&width=1500&lines=Helping+Businesses+Automate+with+Odoo;ERP+Implementation+Specialist;Technical+Consultant+%26+Project+Leader;Business+Process+Reengineering+Expert;Transforming+Ideas+into+Efficient+Systems;I+am+passionate+about+creating+robust+systems+that+solve+real-world+business+challenges.;+With+a+strong+foundation+in+Python+and+Odoo+ecosystems,;I+help+organizations+streamline+their+operations+and+achieve+digital+excellence."/>
-</p>
+Lahore, Pakistan · Available for international projects
 
-  <p>
-    <a href="https://www.linkedin.com/in/muhammad-rizwan-5b202817a/">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2" alt="LinkedIn"/>
-    </a>
-    <a href="https://github.com/rizwanch786">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-    </a>
-    <a href="mailto:rizwangcsit@gmail.com">
-      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-    </a>
-    <img src="https://komarev.com/ghpvc/?username=rizwanch786&style=for-the-badge&color=0077B5" alt="Profile Views"/>
-  </p>
-</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge)](https://rizwanch786.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rizwanch786/)
+[![Email](https://img.shields.io/badge/Email-rizwangcsit%40gmail.com-111111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rizwangcsit@gmail.com)
 
 ---
 
-## 💼 Professional Profile
+## About
 
-<table>
-  <tr>
-    <td>
-      <strong>🏢 Current Role:</strong> Cheif Technology Officer @ <a href="https://www.interconnectiontech.com/">ICT</a><br/>
-      <strong>🎯 Specialization:</strong> Enterprise Solutions & Odoo Customization<br/>
-      <strong>💻 Expertise:</strong> Backend Development, System Integration<br/>
-      <strong>🌍 Location:</strong> Lahore, Pakistan, Punjab, 54000
-    </td>
-    <td align="center">
-      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="180" alt="coding animation"/>
-    </td>
-  </tr>
-</table>
+I help international businesses implement and extend Odoo so sales, inventory, accounting, HR, and operations run in one system.
 
----
+Over 6+ years I have delivered 50+ Odoo implementations across retail, manufacturing, healthcare, real estate, automotive, construction, e-commerce, and professional services. The work covers process mapping, configuration, custom modules, upgrades, integrations, reporting, and go-live support.
 
-## 🎯 Mission & Vision
+I work as a techno-functional consultant. I first understand how the business operates, then decide what should stay standard in Odoo and what needs custom development in Python, OWL, and the ORM.
 
-> **Building scalable, enterprise-grade solutions that drive business transformation through innovative technology and elegant code architecture.**
+## Services
 
-I'm passionate about creating robust systems that solve real-world business challenges. With a strong foundation in Python and Odoo ecosystems, I help organizations streamline their operations and achieve digital excellence.
+| Area | Focus |
+| --- | --- |
+| **Implementation** | Accounting, sales, purchase, inventory, POS, HRMS, manufacturing, and project setups that match real operations |
+| **Custom development** | Python modules, OWL screens, QWeb reports, portals, dashboards, and workflows |
+| **Integrations** | Shopify, logistics partners, attendance devices, payment flows, APIs, and webhooks |
+| **Upgrades** | Module and data migration to a newer Odoo version, with a clear plan for customizations |
+| **Consulting** | Process mapping, reporting, and practical advice for teams running Odoo day to day |
 
----
+## Experience
 
-## 🛠️ Technology Stack
+| Role | Organization | Period |
+| --- | --- | --- |
+| Odoo Technical Lead | Interconnection Technologies | Dec 2025 — Present |
+| Lead Odoo Developer | Business Solutions & Services (BSS) | Aug 2024 — Dec 2025 |
+| Senior Odoo Technical Developer | Crowe Hussain Chaudhury & Co. | Jun 2023 — Aug 2024 |
+| Odoo Technical Developer | CognitiveForce | Dec 2022 — Jun 2023 |
+| Python Developer | Viltco Technologies | Jun 2020 — Dec 2022 |
 
-### 🐍 Backend & Core Languages
-<div>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white" alt="Django"/>
-  <img src="https://img.shields.io/badge/Django_REST-092E20?style=flat&logo=django&logoColor=white" alt="DRF"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-</div>
+## Selected work
 
-### 🏢 Enterprise Solutions
-<div>
-  <img src="https://img.shields.io/badge/Odoo-660099?style=flat&logo=odoo&logoColor=white" alt="Odoo"/>
-  <img src="https://img.shields.io/badge/OpenERP-660099?style=flat&logoColor=white" alt="OpenERP"/>
-  <img src="https://img.shields.io/badge/XML-333333?style=flat&logo=xml&logoColor=white" alt="XML"/>
-</div>
+- **Argora KSA** — Odoo 18 for sales, purchase, inventory, accounting, POS, CRM, HR, and payroll, with Saudi and GCC invoicing
+- **Oxzane Industries LLC** — Odoo 19 for sales, purchase, inventory, manufacturing, accounting, quality, and HR
+- **Business Solutions & Services (BSS), USA** — Odoo 19 multi-company setup across Pakistan, UAE, Saudi Arabia, and the USA
+- **Bandana / UHMM** — Odoo 19 multi-store retail with POS, FBR invoicing, commissions, and warehouse controls
+- **Ammara Printers** — Odoo 19 production flow from CRM and artwork through manufacturing, quality, and dispatch
 
-### 🎨 Frontend & UI/UX
-<div>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" alt="React"/>
-</div>
+More project detail is on the [portfolio](https://rizwanch786.github.io).
 
-### 🧪 Testing & Quality Assurance
-<div>
-  <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white" alt="Selenium"/>
-  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat&logo=pytest&logoColor=white" alt="Pytest"/>
-</div>
+## Technical focus
 
----
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat&logo=odoo&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![XML](https://img.shields.io/badge/XML-333333?style=flat&logo=xml&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-## 💡 About My Work
+Core work: Odoo ORM, OWL, QWeb, REST APIs, and PostgreSQL. Supporting tools include Git, Odoo.sh, and Linux-based deployments.
 
-```python
-class MuhammadRizwan:
-    """
-    Odoo Developer Lead specializing in enterprise solutions
-    """
+## Education
 
-    def __init__(self):
-        self.name = "Muhammad Rizwan"
-        self.pronouns = "He/Him"
-        self.title = "Odoo Developer Lead"
-        self.company = "ICT - Interconnection Technologies"
+**University of the Punjab**  
+Bachelor of Science in Information Technology, 2016 — 2020 · Gold Medalist
 
-        self.expertise = {
-            "backend": ["Python", "Django", "DRF", "Odoo", "OpenERP"],
-            "frontend": ["HTML5", "CSS3", "JavaScript", "React"],
-            "databases": ["PostgreSQL", "MySQL"],
-            "tools": ["Git", "Selenium", "BS4", "REST APIs"],
-            "IDE": ["Pycharm", "VSCode"]
-        }
+Languages: Urdu (full professional proficiency) and English (professional working proficiency).
 
-    def current_mission(self):
-        return {
-            "focus": "Mastering enterprise Odoo development",
-            "challenge": "#100DaysOfCode - Python, Django & Odoo",
-            "goal": "Building scalable, production-grade solutions"
-        }
+## Contact
 
-    def values(self):
-        return [
-            "Code Quality",
-            "Continuous Learning",
-            "Problem Solving",
-            "Team Collaboration",
-            "Innovation"
-        ]
+- Email: [rizwangcsit@gmail.com](mailto:rizwangcsit@gmail.com)
+- Phone / WhatsApp: [+92 303 5585081](https://wa.me/923035585081)
+- LinkedIn: [linkedin.com/in/rizwanch786](https://www.linkedin.com/in/rizwanch786/)
+- Portfolio: [rizwanch786.github.io](https://rizwanch786.github.io)
+- Location: Johar Town, Lahore, Pakistan
 
-developer = MuhammadRizwan()
-```
-
----
-
-## 🎓 Current Learning & Challenges
-
-<div align="left">
-
-| Focus Area | Status | Progress |
-|-----------|--------|----------|
-| **Odoo Advanced Customization** | 🔄 Active | ████████░ 80% |
-| **Django & DRF Mastery** | 🔄 Active | ███████░░ 70% |
-| **Python Advanced Concepts** | 🔄 Active | ████████░ 80% |
-| **#100DaysOfCode Challenge** | 🚀 In Progress | ███████░░ 70% |
-
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <a href="https://github.com/rizwanch786">
-    <div align="center" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 15px;"> <img src="https://github-readme-stats.vercel.app/api?username=rizwanch786&show_icons=true&theme=tokyonight&hide_border=true" height="195"/> <img src="https://github.com/rizwanch786/rizwanch786/blob/main/1674146377380.gif" width="200" height="195"/>
-    <img height="200em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rizwanch786&layout=compact&theme=tokyonight&bg_color=0D1117&text_color=58A6FF&border_color=30363D" alt="Top Languages"/>
-  </a>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=rizwanch786&theme=tokyonight&background=0D1117&border=30363D" alt="GitHub Streak"/>
-</div>
-
----
-
-## 🚀 Key Competencies
-
-<table>
-  <tr>
-    <td align="left"><strong>✨ Odoo Development</strong></td>
-    <td align="left">Custom module development, business process automation, enterprise integration</td>
-  </tr>
-  <tr>
-    <td align="left"><strong>🔧 Backend Architecture</strong></td>
-    <td align="left">RESTful APIs, microservices design, database optimization</td>
-  </tr>
-  <tr>
-    <td align="left"><strong>📊 System Integration</strong></td>
-    <td align="left">ERP customization, third-party integrations, data migration</td>
-  </tr>
-  <tr>
-    <td align="left"><strong>🧩 Problem Solving</strong></td>
-    <td align="left">Complex business logic implementation, performance optimization</td>
-  </tr>
-  <tr>
-    <td align="left"><strong>📚 Code Quality</strong></td>
-    <td align="left">Clean architecture, SOLID principles, comprehensive testing</td>
-  </tr>
-</table>
-
----
-
-## 🌟 Why Work With Me?
-
-<div align="left">
-
-✅ **Proven Track Record** - Successfully delivered enterprise solutions
-
-✅ **Full-Stack Expertise** - Backend to frontend proficiency
-
-✅ **Problem Solver** - Complex challenges are my strength
-
-✅ **Quick Learner** - Rapidly adapts to new technologies
-
-✅ **Team Player** - Collaborative and communication-focused
-
-</div>
-
----
-
-## 💬 Let's Connect & Collaborate!
-
-<div align="left">
-
-I'm always excited to:
-- 💼 Discuss enterprise solutions and best practices
-- 🤝 Collaborate on interesting projects
-- 📚 Share knowledge and learn from the community
-- 🎯 Help solve complex technical challenges
-- 🚀 Explore innovative ideas
-
-### Get In Touch
-
-<a href="https://www.linkedin.com/in/muhammad-rizwan-5b202817a/">
-  <img src="https://img.shields.io/badge/Let's%20Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Connect"/>
-</a>
-
-<a href="https://github.com/rizwanch786">
-  <img src="https://img.shields.io/badge/View%20My%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-  <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60" alt="wave"/>
-
-  <b>Thanks for visiting my profile! If you found something useful, don't forget to ⭐ star my repositories!</b>
-
-  ---
-
-  <sub>🌱 Always growing, always learning, always building something amazing!</sub>
-
-  <p align="center">
-  <sub>© 2026 Muhammad Rizwan. All rights reserved.</sub>
-</p>
-</div>
+If you are planning an Odoo implementation, upgrade, or custom build, send your industry, current system, Odoo version, and the processes you want to improve.

@@ -29,7 +29,7 @@
 
 <p align="left">
   <a href="https://www.odoo.com" target="_blank" rel="noreferrer">
-    <img src="https://cdn.simpleicons.org/odoo/714B67" height="48" alt="Odoo" />
+    <img src="https://cdn.simpleicons.org/odoo/A875A3" width="48" height="48" alt="Odoo" />
   </a>
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=py,django,postgres,js,html,css,git,github,vscode&theme=dark&perline=10" alt="Python, Django, PostgreSQL, JavaScript, HTML, CSS, Git, GitHub, and VS Code" />

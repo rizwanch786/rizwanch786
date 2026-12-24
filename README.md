@@ -14,7 +14,7 @@ I use GitHub to keep implementation work reviewable: small commits, clear pull r
 ## GitHub activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rizwanch786&show_icons=true&include_all_commits=true" alt="GitHub stats showing commits, pull requests, issues, and stars" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rizwanch786&show_icons=true&include_all_commits=true&theme=default" alt="GitHub stats showing commits, pull requests, issues, and stars" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rizwanch786&layout=compact&hide_border=true" alt="Most used languages on GitHub" />
 </p>
 
@@ -23,7 +23,7 @@ I use GitHub to keep implementation work reviewable: small commits, clear pull r
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=rizwanch786&hide_border=true" alt="GitHub contribution graph for recent commits and pushes" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=rizwanch786&theme=github-dark&hide_border=true" alt="GitHub contribution graph for recent commits and pushes" />
 </p>
 
 ## Workflow
